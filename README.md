@@ -6,7 +6,7 @@
 
 ## Overview
 
-I have 6+ years of experience building and supporting business-critical applications. At MicroKosm, I progressed through software engineering and technical product responsibilities while working on a customised ERP supporting approximately 200–250 users across nine businesses.
+I have nearly six years of commercial experience building and supporting business-critical software, progressing from software engineering roles at MicroKosm to Technical Product Manager at Haana Tech. My work spans C#/.NET engineering, backend and full-stack development, ERP and SaaS solutions, data, system integration and technical product delivery. I've worked on a customised ERP supporting approximately 200–250 users across nine businesses. I hold an MSc in Software Engineering with Distinction.
 
 This repository contains the portfolio website, a documented commercial ERP case study, and **independent illustrative C# examples with unit tests**. It does **not** contain the proprietary production ERP source code.
 
