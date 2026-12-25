@@ -1,4 +1,4 @@
-# Talha Javed — Software Engineering Portfolio
+# Talha Javed: Software Engineering Portfolio
 
 **Software Engineer | C# · .NET · ASP.NET Core · SQL Server · Enterprise Applications**
 
@@ -30,17 +30,17 @@ Additional experience: backend and full-stack development, ERP and SaaS, system 
 
 [Read the full case study](docs/CASE-STUDY.md) · [Architecture and migration approach](docs/ARCHITECTURE.md) · [Engineering challenges](docs/ENGINEERING-CHALLENGES.md)
 
-### Customised ERP — architecture at a glance
+### Customised ERP: architecture at a glance
 
 Based on the private SmartERP source repository, the desktop solution separates the WPF client (`ZAS_ERP`) from the business and data project (`ERP_BL`). The code includes domain repositories, an Entity Framework 6 `DBContextERP`, SQL Server persistence, and DevExpress UI and reporting components.
 
 ```mermaid
 flowchart LR
-    UI["ZAS_ERP — WPF and XAML desktop client"] --> Screens["DevExpress controls, screens and reports"]
-    UI --> BL["ERP_BL — business logic and domain modules"]
+    UI["ZAS_ERP: WPF and XAML desktop client"] --> Screens["DevExpress controls, screens and reports"]
+    UI --> BL["ERP_BL: business logic and domain modules"]
     Screens --> BL
-    BL --> Repos["Module repositories — finance, procurement, inventory, administration"]
-    Repos --> EF["Entity Framework 6 — DBContextERP"]
+    BL --> Repos["Module repositories: finance, procurement, inventory, administration"]
+    Repos --> EF["Entity Framework 6: DBContextERP"]
     EF --> SQL[("SQL Server")]
 ```
 
@@ -65,9 +65,9 @@ For build and test commands, inspect the sample projects under [src](src/) and [
 
 ## Documentation
 
-- [Case study — business context, responsibilities and outcomes](docs/CASE-STUDY.md)
-- [Architecture — desktop system and proposed web modernisation](docs/ARCHITECTURE.md)
-- [Engineering challenges — EF, memory, session security and permission trees](docs/ENGINEERING-CHALLENGES.md)
+- [Case study: business context, responsibilities and outcomes](docs/CASE-STUDY.md)
+- [Architecture: desktop system and proposed web modernisation](docs/ARCHITECTURE.md)
+- [Engineering challenges: EF, memory, session security and permission trees](docs/ENGINEERING-CHALLENGES.md)
 - [Security and confidentiality boundaries](SECURITY.md)
 
 ## About this repository
