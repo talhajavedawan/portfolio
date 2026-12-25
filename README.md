@@ -10,6 +10,12 @@ I have nearly six years of commercial experience building and supporting busines
 
 This repository contains the portfolio website, a documented commercial ERP case study, and **independent illustrative C# examples with unit tests**. It does **not** contain the proprietary production ERP source code.
 
+## Core skills
+
+C# · Software development · ASP.NET Core · SQL Server · Software architecture
+
+Additional experience: backend and full-stack development, ERP and SaaS, system integration, business process automation, data analytics, technical leadership and Agile delivery.
+
 ## Commercial project: Customised ERP
 
 **Stack:** C# · .NET Framework 4.6/4.8 · WPF/XAML · DevExpress · Entity Framework 6 · SQL Server
