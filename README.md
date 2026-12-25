@@ -1,18 +1,20 @@
 # Talha Javed: Software Engineering Portfolio
 
-**Software Engineer | C# · .NET · ASP.NET Core · SQL Server · Enterprise Applications**
+**Software Engineer | C# | .NET | ASP.NET Core | SQL Server | Backend & Full-Stack Development | ERP & SaaS Solutions**
 
 [Live portfolio](https://talhajavedawan.github.io/portfolio/) · [CV](https://talhajavedawan.github.io/portfolio/cv/Talha_Javed_CV.pdf) · [LinkedIn](https://www.linkedin.com/in/talha-javed-013319173/)
 
 ## Overview
 
-I have nearly six years of commercial experience building and supporting business-critical software, progressing from software engineering roles at MicroKosm to Technical Product Manager at Haana Tech. My work spans C# and .NET engineering, backend and full-stack development, ERP and SaaS solutions, data, system integration and technical product delivery. I've worked on a customised ERP supporting approximately 200–250 users across nine businesses. I hold an MSc in Software Engineering with Distinction.
+I’m a Software Engineer based in London with nearly six years of commercial experience building and supporting enterprise software, ERP systems and web applications. My technical background includes C#, .NET, ASP.NET Core, SQL Server, REST APIs, full-stack development and system integration. I’ve worked on business-critical software supporting 200–250 users across nine businesses.
+
+My experience also spans technical product management, software architecture, business automation and digital transformation, combining hands-on development with technical leadership and project delivery. I progressed from Software Engineer to Senior Software Engineer at MicroKosm (2019–2023), then Technical Product Manager at Haana Tech (2024–2025). I hold an MSc in Software Engineering with Distinction.
 
 This repository contains the portfolio website, a documented commercial ERP case study, and **independent illustrative C# examples with unit tests**. It does **not** contain the proprietary production ERP source code.
 
 ## Core skills
 
-C# · Software development · ASP.NET Core · SQL Server · Software architecture
+C# · .NET · ASP.NET Core · SQL Server · Software Development · Software Architecture
 
 Additional experience: backend and full-stack development, ERP and SaaS, system integration, business process automation, data analytics, technical leadership and Agile delivery.
 
