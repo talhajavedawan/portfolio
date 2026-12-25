@@ -6,7 +6,7 @@
 
 ## Overview
 
-I have nearly six years of commercial experience building and supporting business-critical software, progressing from software engineering roles at MicroKosm to Technical Product Manager at Haana Tech. My work spans C#/.NET engineering, backend and full-stack development, ERP and SaaS solutions, data, system integration and technical product delivery. I've worked on a customised ERP supporting approximately 200–250 users across nine businesses. I hold an MSc in Software Engineering with Distinction.
+I have nearly six years of commercial experience building and supporting business-critical software, progressing from software engineering roles at MicroKosm to Technical Product Manager at Haana Tech. My work spans C# and .NET engineering, backend and full-stack development, ERP and SaaS solutions, data, system integration and technical product delivery. I've worked on a customised ERP supporting approximately 200–250 users across nine businesses. I hold an MSc in Software Engineering with Distinction.
 
 This repository contains the portfolio website, a documented commercial ERP case study, and **independent illustrative C# examples with unit tests**. It does **not** contain the proprietary production ERP source code.
 
@@ -18,9 +18,9 @@ Additional experience: backend and full-stack development, ERP and SaaS, system 
 
 ## Commercial project: Customised ERP
 
-**Stack:** C# · .NET Framework 4.6/4.8 · WPF/XAML · DevExpress · Entity Framework 6 · SQL Server
+**Stack:** C# · .NET Framework 4.6 and 4.8 · WPF and XAML · DevExpress · Entity Framework 6 · SQL Server
 
-**Modules and business areas:** finance and accounting, sales, procurement, inventory, administrative expenses, reporting, company/department management and permission-controlled workflows.
+**Modules and business areas:** finance and accounting, sales, procurement, inventory, administrative expenses, reporting, company and department management and permission-controlled workflows.
 
 **Selected engineering contributions:**
 - Built and maintained business workflows across finance, procurement and inventory modules.
@@ -32,11 +32,11 @@ Additional experience: backend and full-stack development, ERP and SaaS, system 
 
 ### Customised ERP — architecture at a glance
 
-Based on the private SmartERP source repository, the desktop solution separates the WPF client (`ZAS_ERP`) from the business/data project (`ERP_BL`). The code includes domain repositories, an Entity Framework 6 `DBContextERP`, SQL Server persistence, and DevExpress UI/reporting components.
+Based on the private SmartERP source repository, the desktop solution separates the WPF client (`ZAS_ERP`) from the business and data project (`ERP_BL`). The code includes domain repositories, an Entity Framework 6 `DBContextERP`, SQL Server persistence, and DevExpress UI and reporting components.
 
 ```mermaid
 flowchart LR
-    UI["ZAS_ERP — WPF / XAML desktop client"] --> Screens["DevExpress controls, screens and reports"]
+    UI["ZAS_ERP — WPF and XAML desktop client"] --> Screens["DevExpress controls, screens and reports"]
     UI --> BL["ERP_BL — business logic and domain modules"]
     Screens --> BL
     BL --> Repos["Module repositories — finance, procurement, inventory, administration"]
